@@ -1,0 +1,15 @@
+{
+    "technical_skills": [
+        "Python", "Java", "C++", "JavaScript", "SQL", "HTML", "CSS", "React", "Node.js", "Express", "MongoDB", "PostgreSQL", 
+        "AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "Git", "GitHub", "Vagrant", "Terraform", "Ansible", 
+        "Machine Learning", "Deep Learning", "NLP", "Computer Vision", "TensorFlow", "PyTorch", "Scikit-Learn", "NLTK", "spaCy", 
+        "Data Analysis", "Data Visualization", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Tableau", "Power BI", 
+        "Agile", "Scrum", "DevOps", "CI/CD", "REST API", "GraphQL", "Microservices", "Flask", "Django", "FastAPI",
+        "Spark", "Hadoop", "Kafka", "Data Engineering", "Data Science", "Linux", "Shell Scripting", "Solidity", "Blockchain"
+    ],
+    "soft_skills": [
+        "Communication", "Leadership", "Teamwork", "Problem Solving", "Time Management", "Adaptability", "Creativity", 
+        "Critical Thinking", "Conflict Resolution", "Emotional Intelligence", "Negotiation", "Public Speaking", 
+        "Writing", "Organization", "Attention to Detail"
+    ]
+}
