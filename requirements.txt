@@ -1,9 +1,15 @@
-streamlit
-spacy
-scikit-learn
-pandas
-numpy
-pdfplumber
-plotly
-fpdf2
+# Web UI Framework
+streamlit==1.31.1
 
+# Data Manipulation & Visualization
+pandas==2.2.0
+plotly==5.18.0
+
+# NLP & Machine Learning Core
+# Remember to run: python -m spacy download en_core_web_sm
+spacy==3.7.4
+scikit-learn==1.4.0
+
+# Document Processing
+pdfplumber==0.10.4
+fpdf2==2.7.7
